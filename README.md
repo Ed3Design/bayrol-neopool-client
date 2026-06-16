@@ -43,7 +43,7 @@ if (data.valid) {
 ## Configuration (`pool_client.h`)
 
 ```c
-#define POOL_HOST        "192.168.182.177"  // Tasmota NeoPool Gateway IP
+#define POOL_HOST        "192.168.1.100"  // Tasmota NeoPool Gateway IP — set to yours
 #define POOL_PORT        80
 #define POOL_TIMEOUT_MS  4000
 #define POOL_BUF_SIZE    8192

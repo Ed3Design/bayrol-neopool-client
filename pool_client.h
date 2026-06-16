@@ -3,7 +3,7 @@
  * @file pool_client.h
  * @brief HTTP-Client für die Pool-Steuerung / -Überwachung
  *
- * Gateway: Tasmota NeoPool auf 192.168.182.177 (ESP32, RS485 → Bayrol Salt&Relax Pro)
+ * Gateway: Tasmota NeoPool gateway on your LAN (ESP32, RS485 → Bayrol Salt&Relax Pro)
  * Primärer Endpunkt: GET /cm?cmnd=Status%2010
  * Antwort: JSON mit StatusSNS.NeoPool (Temperature, pH.Value, Redox.Value, Hydrolysis, Pump)
  *
@@ -24,7 +24,7 @@ extern "C" {
 #endif
 
 /* ── Konfiguration ──────────────────────────────────────────────── */
-#define POOL_HOST           "192.168.182.177"   /* Tasmota NeoPool Gateway */
+#define POOL_HOST           "192.168.1.100"   /* Tasmota NeoPool Gateway — set to your gateway IP */
 #define POOL_PORT           80
 #define POOL_TIMEOUT_MS     4000
 #define POOL_BUF_SIZE       8192   /* Tasmota Status-10-Antwort kann >4KB sein */

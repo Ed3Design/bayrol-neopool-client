@@ -1,6 +1,6 @@
 /**
  * @file pool_client.c
- * @brief HTTP-Client für die Pool-Steuerung (Tasmota NeoPool, 192.168.182.177)
+ * @brief HTTP-Client für die Pool-Steuerung (Tasmota NeoPool gateway on the LAN)
  *
  * Strategie:
  *   – Beim ersten erfolgreichen Abruf wird der funktionierende Endpunkt
